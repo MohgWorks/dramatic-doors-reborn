@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "tall_wooden_door",
+  "key": {
+    "#": "minecraft:spruce_door"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "count": 2,
+    "id": "dramaticdoors:tall_spruce_door"
+  }
+}

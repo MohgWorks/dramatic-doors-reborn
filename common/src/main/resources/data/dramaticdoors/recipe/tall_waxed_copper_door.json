@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "tall_waxed_copper_door",
+  "key": {
+    "#": "minecraft:waxed_copper_door"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "count": 2,
+    "id": "dramaticdoors:tall_waxed_copper_door"
+  }
+}

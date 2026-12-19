@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "dramaticdoors:tall_oak_door",
+    "dramaticdoors:tall_spruce_door",
+    "dramaticdoors:tall_birch_door",
+    "dramaticdoors:tall_jungle_door",
+    "dramaticdoors:tall_acacia_door",
+    "dramaticdoors:tall_dark_oak_door",
+    "dramaticdoors:tall_mangrove_door",
+    "dramaticdoors:tall_cherry_door",
+    "dramaticdoors:tall_pale_oak_door",
+    "dramaticdoors:tall_poplar_door",
+    "dramaticdoors:tall_bamboo_door",
+    "dramaticdoors:tall_crimson_door",
+    "dramaticdoors:tall_warped_door",
+    "dramaticdoors:short_oak_door",
+    "dramaticdoors:short_spruce_door",
+    "dramaticdoors:short_birch_door",
+    "dramaticdoors:short_jungle_door",
+    "dramaticdoors:short_acacia_door",
+    "dramaticdoors:short_dark_oak_door",
+    "dramaticdoors:short_mangrove_door",
+    "dramaticdoors:short_cherry_door",
+    "dramaticdoors:short_pale_oak_door",
+    "dramaticdoors:short_poplar_door",
+    "dramaticdoors:short_bamboo_door",
+    "dramaticdoors:short_crimson_door",
+    "dramaticdoors:short_warped_door"
+  ]
+}

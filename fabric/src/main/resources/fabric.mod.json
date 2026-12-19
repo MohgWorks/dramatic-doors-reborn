@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": [
+        "${mod_author}"
+    ],
+    "contributors": [
+        "Kitteh6660 (original Dramatic Doors)"
+    ],
+    "contact": {
+        "sources": "https://github.com/MohgWorks/dramatic-doors-reborn",
+        "issues": "https://github.com/MohgWorks/dramatic-doors-reborn/issues"
+    },
+    "license": "${license}",
+    "icon": "${mod_id}.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.mohgworks.dramaticdoors.fabric.DramaticDoorsFabric"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "fabric-api": "*",
+        "minecraft": ">=26.4 <26.5",
+        "java": ">=${java_version}"
+    }
+}

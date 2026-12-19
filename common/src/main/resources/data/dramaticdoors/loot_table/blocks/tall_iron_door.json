@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dramaticdoors:tall_iron_door",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "dramaticdoors:tall_iron_door",
+            "state": {
+              "third": "lower"
+            }
+          }
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "dramaticdoors:blocks/tall_iron_door"
+}

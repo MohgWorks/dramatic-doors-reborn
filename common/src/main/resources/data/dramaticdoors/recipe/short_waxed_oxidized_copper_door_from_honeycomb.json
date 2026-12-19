@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "short_waxed_oxidized_copper_door",
+  "ingredients": [
+    "dramaticdoors:short_oxidized_copper_door",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "dramaticdoors:short_waxed_oxidized_copper_door"
+  }
+}

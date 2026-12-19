@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "tall_iron_door",
+  "key": {
+    "#": "minecraft:iron_door"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "count": 2,
+    "id": "dramaticdoors:tall_iron_door"
+  }
+}

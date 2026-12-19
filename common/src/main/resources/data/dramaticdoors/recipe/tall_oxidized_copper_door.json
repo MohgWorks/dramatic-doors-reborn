@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "tall_oxidized_copper_door",
+  "key": {
+    "#": "minecraft:oxidized_copper_door"
+  },
+  "pattern": [
+    "#",
+    "#",
+    "#"
+  ],
+  "result": {
+    "count": 2,
+    "id": "dramaticdoors:tall_oxidized_copper_door"
+  }
+}

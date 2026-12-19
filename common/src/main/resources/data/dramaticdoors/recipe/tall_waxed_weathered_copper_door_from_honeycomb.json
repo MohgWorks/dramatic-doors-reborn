@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "tall_waxed_weathered_copper_door",
+  "ingredients": [
+    "dramaticdoors:tall_weathered_copper_door",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "dramaticdoors:tall_waxed_weathered_copper_door"
+  }
+}
