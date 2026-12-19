@@ -36,9 +36,9 @@ jobs:
       - name: Publish Fabric
         uses: Kir-Antipov/mc-publish@v3.3
         with:
-          modrinth-id: ${{ vars.MODRINTH_ID || 'MODRINTH_ID_TODO' }}
+          modrinth-id: ${{ vars.MODRINTH_ID || 'EthSA1ka' }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          curseforge-id: ${{ vars.CURSEFORGE_ID || 'CURSEFORGE_ID_TODO' }}
+          curseforge-id: ${{ vars.CURSEFORGE_ID || '1887158' }}
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: fabric/build/libs/!(*-sources|*-javadoc).jar
@@ -57,9 +57,9 @@ jobs:
       - name: Publish NeoForge
         uses: Kir-Antipov/mc-publish@v3.3
         with:
-          modrinth-id: ${{ vars.MODRINTH_ID || 'MODRINTH_ID_TODO' }}
+          modrinth-id: ${{ vars.MODRINTH_ID || 'EthSA1ka' }}
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
-          curseforge-id: ${{ vars.CURSEFORGE_ID || 'CURSEFORGE_ID_TODO' }}
+          curseforge-id: ${{ vars.CURSEFORGE_ID || '1887158' }}
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: neoforge/build/libs/!(*-sources|*-javadoc).jar
